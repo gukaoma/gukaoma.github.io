@@ -1,1 +1,0 @@
-# gukaoma.github.io
